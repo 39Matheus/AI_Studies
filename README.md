@@ -32,22 +32,26 @@ I will use this repository to organize my notes, document what I learn, share im
 - [ ]	Machine Learning Fundamentals
 - [ ]	Deep Learning
 - [ ]	Large Language Models
+- [ ]	Small Language Models
 - [ ]	Local LLMs
 - [ ]	Retrieval-Augmented Generation
+- [ ]   World Models
 - [ ]   AI Engineering
 - [ ]   Practical Projects
 
 🗂️ **Repository Structure**
 text
-AI_Studies/
-- 01-machine-learning-fundamentals/
-- 02-deep-learning/
-- 03-large-language-models/
-- 04-local-llms/
-- 05-rag/
-- 06-ai-engineering/
-- 07-projects/
-- 08-extras/
+topics/
+- 01-python-utilities-and-specifics/
+- 02-machine-learning-fundamentals/
+- 03-deep-learning/
+- 04-language-models/
+- 05-local-llms/
+- 06-rag/
+- 07-world-models/
+- 08-ai-engineering/
+- 09-projects/
+- 10-extras/
 - resources/
 - glossary/
 
